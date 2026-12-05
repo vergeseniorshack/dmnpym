@@ -1,0 +1,16 @@
+/broadcast/
+/cache/
+/out/
+/attestation/
+/comet/broadcast/
+/comet/cache/
+/comet/cache-liteforge/
+/comet/out/
+/comet/out-liteforge/
+/vaults/out/
+/vaults/cache/
+/vaults/broadcast/
+/comet/research/additional-market-results.json
+*.env
+.env.*
+!.env.example
